@@ -1,6 +1,6 @@
 Summary: AES encryption for SQLite databases
 Name: sqlcipher
-Version: 4.18.0
+Version: 4.21.0
 Release: 1
 License: BSD
 URL: https://github.com/sailfishos/sqlcipher
